@@ -22,7 +22,7 @@ class BankAccount:
 
     def display_balance(self):
         print(f"Account Holder: {self.account_holder}, Your Balance: ${self.balance}")
-        
+# Examples To Try     
 my_account = BankAccount("Ziad", 500)
 my_account.deposit(150)
 my_account.withdraw(100)
